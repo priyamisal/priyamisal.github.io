@@ -1,0 +1,115 @@
+/* Compact live physics feature; uses the site's existing theme tokens. */
+.cosmic-section {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.cosmic-panel {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr);
+  gap: 13px 40px;
+  align-items: center;
+  padding: 26px 30px 19px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 5px;
+  background: var(--bg);
+}
+.cosmic-intro h2 {
+  font-size: clamp(1.8rem, 3.1vw, 2.6rem);
+  letter-spacing: -.04em;
+  margin: 0 0 9px;
+}
+.cosmic-intro p {
+  color: var(--muted);
+  font-size: 14px;
+  font-style: italic;
+  margin: 0;
+}
+.cosmic-stats {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+}
+.cosmic-stat {
+  padding: 3px 17px;
+  border-left: 1px solid var(--border);
+  min-width: 0;
+}
+.cosmic-stat dt {
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--muted);
+  min-height: 38px;
+}
+.cosmic-stat dd {
+  font-size: clamp(1.3rem, 2.2vw, 2.1rem);
+  letter-spacing: -.04em;
+  font-weight: 650;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  margin: 5px 0 0;
+  color: var(--blue);
+}
+.cosmic-stat:nth-child(2) dd { color: var(--accent); }
+.cosmic-unit {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.cosmic-rate {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-top: 6px;
+}
+.cosmic-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  padding-top: 11px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.cosmic-footer strong { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.cosmic-pause {
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--muted);
+  background: transparent;
+}
+.cosmic-pause:hover { border-color: var(--accent); color: var(--text); }
+.cosmic-note {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+.cosmic-panel noscript { grid-column: 1 / -1; }
+@media (max-width: 880px) {
+  .cosmic-panel { grid-template-columns: minmax(0,1fr); gap: 18px; padding: 22px; }
+  .cosmic-stats { gap: 20px; }
+  .cosmic-stat { padding: 0 0 0 13px; }
+  .cosmic-stat dd { font-size: clamp(1.4rem, 4vw, 2rem); }
+}
+@media (max-width: 420px) {
+  .cosmic-section { padding: 22px 0; }
+  .cosmic-panel { padding: 18px; }
+  .cosmic-stats { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  .cosmic-stat dt { min-height: 0; }
+}

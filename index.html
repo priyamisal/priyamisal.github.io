@@ -8,7 +8,9 @@
   <title>Priya Misal | Astronomy, Physics & Mathematics</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="cosmic.css">
   <script src="script.js" defer></script>
+  <script src="cosmic.js" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
@@ -55,6 +57,33 @@
           <div class="portrait"><img src="profile.jpg" width="1000" height="1250" alt="Priya Misal" id="profile-photo"></div>
           <figcaption><span>Melbourne, Florida</span><span>Florida Tech</span></figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="cosmic-section" aria-labelledby="cosmic-title">
+      <div class="wrap">
+        <div class="cosmic-panel">
+          <div class="cosmic-intro">
+            <h2 id="cosmic-title">Meanwhile, in the universe...</h2>
+            <p>And you thought you were just sitting still.</p>
+          </div>
+          <dl class="cosmic-stats" aria-label="Estimated distances since this page opened">
+            <div class="cosmic-stat">
+              <dt>Earth’s journey around the Sun</dt>
+              <dd><span id="cosmic-earth">0</span> <span class="cosmic-unit">km</span><span class="cosmic-rate">≈ 29.78 km/s</span></dd>
+            </div>
+            <div class="cosmic-stat">
+              <dt>Distance light could travel in a vacuum</dt>
+              <dd><span id="cosmic-light">0</span> <span class="cosmic-unit">km</span><span class="cosmic-rate">299,792.458 km/s</span></dd>
+            </div>
+          </dl>
+          <div class="cosmic-footer">
+            <span>Since this page opened: <strong id="cosmic-elapsed">0 s</strong></span>
+            <button type="button" id="cosmic-pause" class="cosmic-pause" hidden>Pause counters</button>
+          </div>
+          <p class="cosmic-note">Calculated from elapsed time using Earth’s approximate mean orbital speed and the speed of light in a vacuum.</p>
+          <noscript><p class="cosmic-note">Enable JavaScript to see the distances update live.</p></noscript>
+        </div>
       </div>
     </section>
 
