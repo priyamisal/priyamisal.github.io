@@ -32,7 +32,7 @@
   document.addEventListener("keydown", event => { if (event.key === "Escape") setMenu(false); });
 
   // Upload an approved public CV named CV.pdf, then set this to true.
-  const cvAvailable = false;
+  const cvAvailable = true;
   if (cvAvailable) {
     document.getElementById("cv-download").hidden = false;
     document.getElementById("cv-status").textContent = "Download my academic curriculum vitae.";
